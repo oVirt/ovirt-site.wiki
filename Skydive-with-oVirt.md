@@ -1,8 +1,6 @@
----
-title: Skydive with oVirt
-category: Integration with oVirt
-authors: mburman
----
+| title              | category               | authors |
+| -------------------|:----------------------:|--------:|
+| Skydive with oVirt | Integration with oVirt | mburman |
 
 # Skydive
 
