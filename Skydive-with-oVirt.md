@@ -26,15 +26,29 @@ It has features such as:
 
 [skydive:vars]
 skydive_listen_ip=0.0.0.0
+skydive_fabric_default_interface=ovirtmgmt
+
+skydive_os_auth_url=https://<FQDN>:35357/v2.0
+skydive_os_service_username=<username>
+skydive_os_service_password=<password>
+skydive_os_service_tenant_name=service
+skydive_os_service_domain_name=Default
+skydive_os_service_region_name=RegionOne
 
 [analyzers]
-<FQDN> ansible_ssh_user=root
+<FQDN> ansible_ssh_user=root ansible_ssh_pass=<password>
 
 [agents]
-<FQDN> ansible_ssh_user=root
-<FQDN> ansible_ssh_user=root
-<FQDN> ansible_ssh_user=root
+<FQDN> ansible_ssh_user=root ansible_ssh_pass=<password>
+<FQDN> ansible_ssh_user=root ansible_ssh_pass=<password>
+<FQDN> ansible_ssh_user=root ansible_ssh_pass=<password>
+<FQDN> ansible_ssh_user=root ansible_ssh_pass=<password>
+
+[agents:vars]
+skydive_extra_config={'agent.topology.probes': ['ovsdb', 'neutron'], 'agent.topology.neutron.ssl_insecure': true}
 ~~~~
 
-3. Edit git/skydive/contrib/ansible/roles/skydive_analyzer/defaults/main.yml
-~~~~
+3. cd to git/skydive/contrib/ansible
+4. Run ansible-playbook -i <inventory file> playbook.yml.sample
+5. Connect to skydive UI http://<IP or FQDN:8082>
+If the UI cannot be accessed flush the iptables 
