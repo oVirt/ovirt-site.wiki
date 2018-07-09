@@ -49,5 +49,5 @@ skydive_extra_config={'agent.topology.probes': ['ovsdb', 'neutron'], 'agent.topo
 
 3. cd to git/skydive/contrib/ansible
 4. Run ansible-playbook -i <inventory file> playbook.yml.sample
-5. Connect to skydive UI http://<IP or FQDN:8082>
-If the UI cannot be accessed flush the iptables 
+5. Connect to skydive UI http://<IP/FQDN>:8082
+6. If the UI cannot be accessed flush the iptables 
