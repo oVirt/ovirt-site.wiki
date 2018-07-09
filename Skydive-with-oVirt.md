@@ -2,6 +2,7 @@
 title: Skydive with oVirt
 category: Integration with oVirt
 authors: mburman
+---
 
 # Skydive
 
@@ -20,9 +21,9 @@ It has features such as:
 1. git clone https://github.com/skydive-project/skydive.git
 2. Create inventory file
 ~~~~  
-  [skydive:children]
-    analyzers
-    agents
+[skydive:children]
+analyzers
+agents
 
 [skydive:vars]
 skydive_listen_ip=0.0.0.0
