@@ -2,7 +2,7 @@ Collecting build enablement status here.
 
 | Package | Built in COPR? | Should be removed from master? |
 |---------|----------------|--------------------------------|
-| **engine-db-query** | **no** | no |
+| engine-db-query | yes | no |
 | imgbased | yes | no |
 | ioprocess | yes | no |
 | **java-client-kubevirt** | **no** | no |
