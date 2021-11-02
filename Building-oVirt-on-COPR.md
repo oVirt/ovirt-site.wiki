@@ -45,18 +45,18 @@ Collecting build enablement status here.
 | **ovirt-lldp-labeler** | **no** | no |
 | ovirt-log-collector | yes | no |
 | **ovirt-node-ng-image-update** | **no** | no |
-| ovirt-openvswitch | | |
-| ovirt-provider-ovn | | |
-| ovirt-release44 | | yes |
-| ovirt-release-master | | |
-| ovirt-scheduler-proxy | | |
-| ovirt-vmconsole | | |
-| ovirt-web-ui | | |
-| python38-ovirt-engine-sdk4 | | |
-| python-windows | | |
-| pywin32-py2.7 | | |
-| rubygem-ovirt-engine-sdk4 | | |
-| safelease | | |
-| vdsm | | |
-| vdsm-jsonrpc-java | | |
-| wix-toolset-binaries | | |
+| ovirt-openvswitch | yes | no |
+| ovirt-provider-ovn | yes | no |
+| **ovirt-release44** | no | **yes** |
+| ovirt-release-master | yes | no |
+| **ovirt-scheduler-proxy** | **no** | **?** |
+| ovirt-vmconsole | yes | no |
+| **ovirt-web-ui** | **no** | no |
+| **python38-ovirt-engine-sdk4** | **no** | **?** |
+| **python-windows** | **no** | **?** |
+| **pywin32-py2.7** | **no** | **?** |
+| **rubygem-ovirt-engine-sdk4** | **no** | **?** |
+| safelease | yes | no |
+| vdsm | yes | no |
+| **vdsm-jsonrpc-java** | **no** | no |
+| **wix-toolset-binaries** | **no** | **?** |
