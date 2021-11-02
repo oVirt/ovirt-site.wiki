@@ -9,22 +9,22 @@ Collecting build enablement status here.
 | **java-ovirt-engine-sdk4** | **no** | no |
 | mom | yes | no |
 | *otopi* | yes | no |
-| **ovirt-ansible-cluster-upgrade** | **no** | **?** |
+| **ovirt-ansible-cluster-upgrade** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
 | **ovirt-ansible-collection** | **no** | no |
-| **ovirt-ansible-disaster-recovery** | **no** | **?** |
-| **ovirt-ansible-engine-setup** | **no** | **?** |
-| **ovirt-ansible-hosted-engine-setup** | **no** | **?** |
-| **ovirt-ansible-image-template** | **no** | **?** |
-| **ovirt-ansible-infra** | **no** | **?** |
-| **ovirt-ansible-manageiq** | **no** | **?** |
-| **ovirt-ansible-repositories** | **no** | **?** |
-| **ovirt-ansible-roles** | **no** | **?** |
-| **ovirt-ansible-shutdown-env** | **no** | **?** |
-| **ovirt-ansible-vm-infra** | **no** | **?** |
+| **ovirt-ansible-disaster-recovery** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-engine-setup** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-hosted-engine-setup** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-image-template** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-infra** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-manageiq** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-repositories** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-roles** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-shutdown-env** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| **ovirt-ansible-vm-infra** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
 | ovirt-cockpit-sso | yes | no |
 | **ovirt-dependencies** | **no** | no |
 | ovirt-engine | yes | no |
-| **ovirt-engine-api-explorer** | **no** | **?** |
+| **ovirt-engine-api-explorer** | **no** | **yes, removed from the project** |
 | **ovirt-engine-appliance** | **no** | no |
 | **ovirt-engine-appliance-centos-stream** | **no** | **?** |
 | **ovirt-engine-dwh** | **no** | no |
@@ -52,10 +52,10 @@ Collecting build enablement status here.
 | **ovirt-scheduler-proxy** | **no** | **?** |
 | ovirt-vmconsole | yes | no |
 | **ovirt-web-ui** | **no** | no |
-| **python38-ovirt-engine-sdk4** | **no** | **?** |
+| **python38-ovirt-engine-sdk4** | **no** | **I think we can remove from master now** |
 | **python-windows** | **no** | **?** |
 | **pywin32-py2.7** | **no** | **?** |
-| **rubygem-ovirt-engine-sdk4** | **no** | **?** |
+| **rubygem-ovirt-engine-sdk4** | **no** | **no** |
 | safelease | yes | no |
 | vdsm | yes | no |
 | **vdsm-jsonrpc-java** | **no** | no |
