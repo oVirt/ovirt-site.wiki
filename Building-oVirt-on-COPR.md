@@ -21,30 +21,30 @@ Collecting build enablement status here.
 | **ovirt-ansible-roles** | **no** | **?** |
 | **ovirt-ansible-shutdown-env** | **no** | **?** |
 | **ovirt-ansible-vm-infra** | **no** | **?** |
-| ovirt-cockpit-sso | | |
-| ovirt-dependencies | | |
-| ovirt-engine | | |
-| ovirt-engine-api-explorer | | |
-| ovirt-engine-appliance | | |
-| ovirt-engine-appliance-centos-stream | | |
-| ovirt-engine-dwh | | |
-| ovirt-engine-extension-aaa-jdbc | | |
-| ovirt-engine-extension-aaa-ldap | | |
-| ovirt-engine-extension-aaa-misc | | |
-| ovirt-engine-extension-logger-log4j | | |
-| ovirt-engine-extensions-api | | |
-| ovirt-engine-metrics | | |
-| ovirt-engine-nodejs-modules | | |
-| ovirt-engine-ui-extensions | | |
-| ovirt-engine-wildfly | | |
-| ovirt-engine-wildfly-overlay | | |
-| ovirt-host | | |
-| ovirt-hosted-engine-ha | | |
-| ovirt-hosted-engine-setup | | |
-| ovirt-jboss-modules-maven-plugin | | |
-| ovirt-lldp-labeler | | |
-| ovirt-log-collector | | |
-| ovirt-node-ng-image-update | | |
+| ovirt-cockpit-sso | yes | no |
+| **ovirt-dependencies** | **no** | no |
+| ovirt-engine | yes | no |
+| **ovirt-engine-api-explorer** | **no** | **?** |
+| **ovirt-engine-appliance** | **no** | no |
+| **ovirt-engine-appliance-centos-stream** | **no** | **?** |
+| **ovirt-engine-dwh** | **no** | no |
+| **ovirt-engine-extension-aaa-jdbc** | **no** | no |
+| **ovirt-engine-extension-aaa-ldap** | **no** | no |
+| **ovirt-engine-extension-aaa-misc** | **no** | no |
+| **ovirt-engine-extension-logger-log4j** | **no** | no |
+| **ovirt-engine-extensions-api** | **no** | no |
+| ovirt-engine-metrics | yes | no |
+| **ovirt-engine-nodejs-modules** | **no** | no |
+| **ovirt-engine-ui-extensions** | **no** | no |
+| ovirt-engine-wildfly | yes | no |
+| ovirt-engine-wildfly-overlay | yes | no |
+| ovirt-host | yes | no |
+| ovirt-hosted-engine-ha | yes | no |
+| ovirt-hosted-engine-setup | yes | no |
+| ovirt-jboss-modules-maven-plugin | yes | no |
+| **ovirt-lldp-labeler** | **no** | no |
+| ovirt-log-collector | yes | no |
+| **ovirt-node-ng-image-update** | **no** | no |
 | ovirt-openvswitch | | |
 | ovirt-provider-ovn | | |
 | ovirt-release44 | | yes |
