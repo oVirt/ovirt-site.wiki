@@ -2,24 +2,25 @@ Collecting build enablement status here.
 
 | Package | Built in COPR? | Should be removed from master? |
 |---------|----------------|--------------------------------|
-| engine-db-query | | |
-| imgbased | | |
-| ioprocess | | |
-| java-client-kubevirt | | |
-| java-ovirt-engine-sdk4 | | |
-| mom | | |
-| ovirt-ansible-cluster-upgrade | | |
-| ovirt-ansible-collection | | |
-| ovirt-ansible-disaster-recovery | | |
-| ovirt-ansible-engine-setup | | |
-| ovirt-ansible-hosted-engine-setup | | |
-| ovirt-ansible-image-template | | |
-| ovirt-ansible-infra | | |
-| ovirt-ansible-manageiq | | |
-| ovirt-ansible-repositories | | |
-| ovirt-ansible-roles | | |
-| ovirt-ansible-shutdown-env | | |
-| ovirt-ansible-vm-infra | | |
+| **engine-db-query** | **no** | no |
+| imgbased | yes | no |
+| ioprocess | yes | no |
+| **java-client-kubevirt** | **no** | no |
+| **java-ovirt-engine-sdk4** | **no** | no |
+| mom | yes | no |
+| *otopi* | yes | no |
+| **ovirt-ansible-cluster-upgrade** | **no** | **?** |
+| **ovirt-ansible-collection** | **no** | no |
+| **ovirt-ansible-disaster-recovery** | **no** | **?** |
+| **ovirt-ansible-engine-setup** | **no** | **?** |
+| **ovirt-ansible-hosted-engine-setup** | **no** | **?** |
+| **ovirt-ansible-image-template** | **no** | **?** |
+| **ovirt-ansible-infra** | **no** | **?** |
+| **ovirt-ansible-manageiq** | **no** | **?** |
+| **ovirt-ansible-repositories** | **no** | **?** |
+| **ovirt-ansible-roles** | **no** | **?** |
+| **ovirt-ansible-shutdown-env** | **no** | **?** |
+| **ovirt-ansible-vm-infra** | **no** | **?** |
 | ovirt-cockpit-sso | | |
 | ovirt-dependencies | | |
 | ovirt-engine | | |
