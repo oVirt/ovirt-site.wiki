@@ -54,7 +54,7 @@ Collecting build enablement status here.
 | **ovirt-web-ui** | **no** | no |
 | ~~python38-ovirt-engine-sdk4~~ | no | we can remove from master now |
 | ~~python-windows~~ | no | yes |
-| **pywin32-py2.7** | no | **yes** |
+| ~~pywin32-py2.7~~ | no | yes |
 | **rubygem-ovirt-engine-sdk4** | **no** | **no** |
 | safelease | yes | no |
 | vdsm | yes | no |
