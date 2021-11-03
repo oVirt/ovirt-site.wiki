@@ -11,7 +11,7 @@ Collecting build enablement status here.
 | *otopi* | yes | no |
 | ~~ovirt-ansible-cluster-upgrade~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | **ovirt-ansible-collection** | **no** | no |
-| **ovirt-ansible-disaster-recovery** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| ~~ovirt-ansible-disaster-recovery~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | **ovirt-ansible-engine-setup** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
 | **ovirt-ansible-hosted-engine-setup** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
 | **ovirt-ansible-image-template** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
