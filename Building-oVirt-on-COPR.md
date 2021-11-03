@@ -52,7 +52,7 @@ Collecting build enablement status here.
 | **ovirt-scheduler-proxy** | **no** | **?** |
 | ovirt-vmconsole | yes | no |
 | **ovirt-web-ui** | **no** | no |
-| **python38-ovirt-engine-sdk4** | **no** | **I think we can remove from master now** |
+| ~~python38-ovirt-engine-sdk4~~ | no | we can remove from master now |
 | **python-windows** | **no** | **?** |
 | **pywin32-py2.7** | **no** | **?** |
 | **rubygem-ovirt-engine-sdk4** | **no** | **no** |
