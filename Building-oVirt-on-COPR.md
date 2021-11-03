@@ -59,4 +59,4 @@ Collecting build enablement status here.
 | safelease | yes | no |
 | vdsm | yes | no |
 | **vdsm-jsonrpc-java** | **no** | no |
-| **wix-toolset-binaries** | no | **yes** |
+| ~~wix-toolset-binaries~~ | no | yes |
