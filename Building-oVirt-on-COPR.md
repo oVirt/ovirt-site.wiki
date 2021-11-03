@@ -24,7 +24,7 @@ Collecting build enablement status here.
 | ovirt-cockpit-sso | yes | no |
 | **ovirt-dependencies** | **no** | no |
 | ovirt-engine | yes | no |
-| **ovirt-engine-api-explorer** | **no** | **yes, removed from the project** |
+| ~~ovirt-engine-api-explorer~~ | no | yes, removed from the project |
 | **ovirt-engine-appliance** | **no** | no |
 | **ovirt-engine-appliance-centos-stream** | **no** | **?** |
 | **ovirt-engine-dwh** | **no** | no |
