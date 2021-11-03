@@ -49,7 +49,7 @@ Collecting build enablement status here.
 | ovirt-provider-ovn | yes | no |
 | ~~ovirt-release44~~ | no | yes |
 | ovirt-release-master | yes | no |
-| **ovirt-scheduler-proxy** | **no** | **?** |
+| **ovirt-scheduler-proxy** | **no** | yes |
 | ovirt-vmconsole | yes | no |
 | **ovirt-web-ui** | **no** | no |
 | ~~python38-ovirt-engine-sdk4~~ | no | we can remove from master now |
