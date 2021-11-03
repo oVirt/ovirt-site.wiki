@@ -39,10 +39,10 @@ Collecting build enablement status here.
 | ovirt-engine-wildfly | yes | no |
 | ovirt-engine-wildfly-overlay | yes | no |
 | ovirt-host | yes | no |
-| ovirt-hosted-engine-ha | yes | no |
+| **ovirt-hosted-engine-ha** | **no** | no |
 | ovirt-hosted-engine-setup | yes | no |
 | ovirt-jboss-modules-maven-plugin | yes | no |
-| **ovirt-lldp-labeler** | **no** | no |
+| ovirt-lldp-labeler | yes | no |
 | ovirt-log-collector | yes | no |
 | **ovirt-node-ng-image-update** | **no** | no |
 | ovirt-openvswitch | yes | no |
