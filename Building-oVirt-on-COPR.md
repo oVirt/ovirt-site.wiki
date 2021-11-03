@@ -18,7 +18,7 @@ Collecting build enablement status here.
 | ~~ovirt-ansible-infra~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | ~~ovirt-ansible-manageiq~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | ~~ovirt-ansible-repositories~~ | no | yes, obsoleted by ovirt-ansible-collection |
-| **ovirt-ansible-roles** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
+| ~~ovirt-ansible-roles~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | **ovirt-ansible-shutdown-env** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
 | **ovirt-ansible-vm-infra** | **no** | **yes, obsoleted by ovirt-ansible-collection** |
 | ovirt-cockpit-sso | yes | no |
