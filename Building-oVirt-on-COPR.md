@@ -47,7 +47,7 @@ Collecting build enablement status here.
 | **ovirt-node-ng-image-update** | **no** | no |
 | ovirt-openvswitch | yes | no |
 | ovirt-provider-ovn | yes | no |
-| **ovirt-release44** | no | **yes** |
+| ~~ovirt-release44~~ | no | yes |
 | ovirt-release-master | yes | no |
 | **ovirt-scheduler-proxy** | **no** | **?** |
 | ovirt-vmconsole | yes | no |
