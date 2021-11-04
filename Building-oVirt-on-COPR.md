@@ -2,6 +2,7 @@ Collecting build enablement status here.
 
 | Package | Built in COPR? | Should be removed from master? |
 |---------|----------------|--------------------------------|
+| **cockpit-ovirt-dashboard** | **no** | **?** |
 | engine-db-query | yes | no |
 | imgbased | yes | no |
 | ioprocess | yes | no |
