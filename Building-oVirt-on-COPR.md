@@ -4,10 +4,12 @@ Collecting build enablement status here.
 |---------|----------------|--------------------------------|
 | **cockpit-ovirt-dashboard** | **no** | **?** |
 | engine-db-query | yes | no |
+| **go-ovirt-engine-sdk4** | **no** | **?** |
 | imgbased | yes | no |
 | ioprocess | yes | no |
 | **java-client-kubevirt** | **no** | no |
 | **java-ovirt-engine-sdk4** | **no** | no |
+| **mingw-spice-vdagent** | no | **yes** |
 | mom | yes | no |
 | *otopi* | yes | no |
 | ~~ovirt-ansible-cluster-upgrade~~ | no | yes, obsoleted by ovirt-ansible-collection |
@@ -51,6 +53,7 @@ Collecting build enablement status here.
 | ~~ovirt-release44~~ | no | yes |
 | ovirt-release-master | yes | no |
 | ~~ovirt-scheduler-proxy~~ | no | yes |
+| ovirt-setup-lib | yes | no |
 | ovirt-vmconsole | yes | no |
 | **ovirt-web-ui** | **no** | no |
 | python-ovirt-engine-sdk4 | yes | no |
