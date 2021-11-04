@@ -35,7 +35,7 @@ Collecting build enablement status here.
 | **ovirt-engine-extension-aaa-ldap** | **no** | no |
 | **ovirt-engine-extension-aaa-misc** | **no** | no |
 | **ovirt-engine-extension-logger-log4j** | **no** | no |
-| **ovirt-engine-extensions-api** | **no** | no |
+| ovirt-engine-extensions-api | yes | no |
 | ovirt-engine-metrics | yes | no |
 | **ovirt-engine-nodejs-modules** | **no** | no |
 | **ovirt-engine-ui-extensions** | **no** | no |
