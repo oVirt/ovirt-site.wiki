@@ -23,7 +23,7 @@ Collecting build enablement status here.
 | ~~ovirt-ansible-shutdown-env~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | ~~ovirt-ansible-vm-infra~~ | no | yes, obsoleted by ovirt-ansible-collection |
 | ovirt-cockpit-sso | yes | no |
-| **ovirt-dependencies** | **no** | no |
+| ovirt-dependencies | yes | no |
 | ovirt-engine | yes | no |
 | ~~ovirt-engine-api-explorer~~ | no | yes, removed from the project |
 | **ovirt-engine-appliance** | **no** | no |
