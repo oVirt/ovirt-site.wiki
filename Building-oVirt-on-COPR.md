@@ -28,7 +28,7 @@ Collecting build enablement status here.
 | ~~ovirt-engine-api-explorer~~ | no | yes, removed from the project |
 | **ovirt-engine-appliance** | **no** | no |
 | **ovirt-engine-appliance-centos-stream** | **no** | **?** |
-| **ovirt-engine-dwh** | **no** | no |
+| ovirt-engine-dwh | yes | no |
 | **ovirt-engine-extension-aaa-jdbc** | **no** | no |
 | **ovirt-engine-extension-aaa-ldap** | **no** | no |
 | **ovirt-engine-extension-aaa-misc** | **no** | no |
