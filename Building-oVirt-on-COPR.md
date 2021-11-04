@@ -60,5 +60,5 @@ Collecting build enablement status here.
 | **rubygem-ovirt-engine-sdk4** | yes | **?** |
 | safelease | yes | no |
 | vdsm | yes | no |
-| **vdsm-jsonrpc-java** | **no** | no |
+| vdsm-jsonrpc-java | yes | no |
 | ~~wix-toolset-binaries~~ | no | yes |
