@@ -33,7 +33,7 @@ Collecting build enablement status here.
 | ovirt-engine-dwh | yes | no |
 | ovirt-engine-extension-aaa-jdbc | yes | no |
 | ovirt-engine-extension-aaa-ldap | yes | no |
-| **ovirt-engine-extension-aaa-misc** | **no** | no |
+| ovirt-engine-extension-aaa-misc | yes | no |
 | **ovirt-engine-extension-logger-log4j** | **no** | no |
 | ovirt-engine-extensions-api | yes | no |
 | ovirt-engine-metrics | yes | no |
