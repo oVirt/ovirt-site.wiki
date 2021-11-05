@@ -9,7 +9,7 @@ Collecting build enablement status here.
 | ioprocess | yes | no |
 | **java-client-kubevirt** | **no** | no |
 | **java-ovirt-engine-sdk4** | **no** | no |
-| **mingw-spice-vdagent** | no | **yes** |
+| ~~mingw-spice-vdagent~~ | no | yes |
 | mom | yes | no |
 | *otopi* | yes | no |
 | ~~ovirt-ansible-cluster-upgrade~~ | no | yes, obsoleted by ovirt-ansible-collection |
