@@ -8,7 +8,7 @@ Collecting build enablement status here.
 | imgbased | yes | no |
 | ioprocess | yes | no |
 | java-client-kubevirt | yes | no |
-| **java-ovirt-engine-sdk4** | **no** | no |
+| **java-ovirt-engine-sdk4** | **https://gerrit.ovirt.org/c/ovirt-engine-sdk-java/+/117493** | no |
 | ~~mingw-spice-vdagent~~ | no | yes |
 | mom | yes | no |
 | *otopi* | yes | no |
@@ -37,8 +37,8 @@ Collecting build enablement status here.
 | ovirt-engine-extension-logger-log4j | yes | no |
 | ovirt-engine-extensions-api | yes | no |
 | ovirt-engine-metrics | yes | no |
-| **ovirt-engine-nodejs-modules** | **no** | no |
-| **ovirt-engine-ui-extensions** | **no** | no |
+| **ovirt-engine-nodejs-modules** | **https://gerrit.ovirt.org/c/ovirt-engine-nodejs-modules/+/117506** | no |
+| **ovirt-engine-ui-extensions** | **https://gerrit.ovirt.org/c/ovirt-engine-ui-extensions/+/117512** | no |
 | ovirt-engine-wildfly | yes | no |
 | ovirt-engine-wildfly-overlay | yes | no |
 | ovirt-host | yes | no |
