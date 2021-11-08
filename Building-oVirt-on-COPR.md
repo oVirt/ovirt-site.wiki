@@ -8,7 +8,7 @@ Collecting build enablement status here.
 | imgbased | yes | no |
 | ioprocess | yes | no |
 | java-client-kubevirt | yes | no |
-| **java-ovirt-engine-sdk4** | **https://gerrit.ovirt.org/c/ovirt-engine-sdk-java/+/117493** | no |
+| java-ovirt-engine-sdk4 | yes | no |
 | ~~mingw-spice-vdagent~~ | no | yes |
 | mom | yes | no |
 | *otopi* | yes | no |
