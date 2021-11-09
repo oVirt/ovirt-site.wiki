@@ -55,7 +55,7 @@ Collecting build enablement status here.
 | ~~ovirt-scheduler-proxy~~ | no | yes |
 | ovirt-setup-lib | yes | no |
 | ovirt-vmconsole | yes | no |
-| **ovirt-web-ui** | **no** | no |
+| **ovirt-web-ui** | **https://github.com/oVirt/ovirt-web-ui/pull/1532** | no |
 | python-ovirt-engine-sdk4 | yes | no |
 | ~~python38-ovirt-engine-sdk4~~ | no | we can remove from master now |
 | ~~python-windows~~ | no | yes |
