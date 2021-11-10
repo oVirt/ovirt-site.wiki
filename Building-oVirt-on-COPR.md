@@ -4,7 +4,7 @@ Collecting build enablement status here.
 |---------|----------------|--------------------------------|
 | cockpit-ovirt-dashboard | yes | no |
 | engine-db-query | yes | no |
-| **go-ovirt-engine-sdk4** | no | **yes** |
+| go-ovirt-engine-sdk4 | no | yes |
 | imgbased | yes | no |
 | ioprocess | yes | no |
 | java-client-kubevirt | yes | no |
