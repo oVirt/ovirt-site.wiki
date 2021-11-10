@@ -2,7 +2,7 @@ Collecting build enablement status here.
 
 | Package | Built in COPR? | Should be removed from master? |
 |---------|----------------|--------------------------------|
-| **cockpit-ovirt-dashboard** | **https://gerrit.ovirt.org/c/cockpit-ovirt/+/117548** | **?** |
+| cockpit-ovirt-dashboard | yes | no |
 | engine-db-query | yes | no |
 | **go-ovirt-engine-sdk4** | no | **yes** |
 | imgbased | yes | no |
