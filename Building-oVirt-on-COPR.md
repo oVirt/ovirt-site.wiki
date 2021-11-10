@@ -4,7 +4,7 @@ Collecting build enablement status here.
 |---------|----------------|--------------------------------|
 | **cockpit-ovirt-dashboard** | **https://gerrit.ovirt.org/c/cockpit-ovirt/+/117548** | **?** |
 | engine-db-query | yes | no |
-| **go-ovirt-engine-sdk4** | **no** | **?** |
+| **go-ovirt-engine-sdk4** | no | **yes** |
 | imgbased | yes | no |
 | ioprocess | yes | no |
 | java-client-kubevirt | yes | no |
