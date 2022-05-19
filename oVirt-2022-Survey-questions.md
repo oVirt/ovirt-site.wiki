@@ -74,6 +74,17 @@ The following is just a draft of what will be asked within the survey, it's not 
 - user choice is restricted by removing consoles via VM config
 - user choice is restricted (outside of oVirt)  by blocking access (i.e. on firewall)
 
+## Which user settings (i.e. persisted settings for the logged-in user) in Administration Portal are missing and highly required to be added?
+- disable confirmation messages settings
+- disable notification messages setting
+- session timeout settings
+- refresh intervals settings
+- global level console options (and not just per VM)
+- anything else?
+
+## Which improvements in the UI (for Admin Portal and VM Portal) do you think are mostly required?
+*a free text answer*
+
 
 ***
 
