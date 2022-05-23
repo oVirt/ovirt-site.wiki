@@ -85,6 +85,48 @@ The following is just a draft of what will be asked within the survey, it's not 
 ## Which improvements in the UI (for Admin Portal and VM Portal) do you think are mostly required?
 *a free text answer*
 
+## Do you use any 3rd party management utility?
+- oVirt Desktop Client
+- moVirt (abandoned in 2022)
+- Other: Free text entry.
+
+## If you use a third party management utility, what kind of users are allowed to use it?
+- Admins only.
+- End Users only.
+- Admins / End Users.
+- Auditors.
+- Everyone.
+
+## If you use a third party management utility, what is your primary reason for using it?
+- Avoid using a web browser.
+- Limit engine visibility to end-users / avoid overwhelming them.
+- Backup and Restoration.
+- Security.
+- Other: Free text entry.
+
+## If you use a third party management utility, what is a feature you'd like to see implemented most?
+- Image upload / download.
+- VM creation / deletion.
+- VM config edit.
+- Other: Free text entry.
+
+## What is the most frusturating part of managing an oVirt installation?
+- Storage Domain connectivity.
+- CentOS Stream updates.
+- Certificate Management.
+- Lack of CPU type options / Unsupported configurations.
+- Lack of official support for versions other than the most recent release of oVirt.
+- Other: Free text entry.
+
+## What feature would you like to see implemented in oVirt? (Select all that apply.)
+- More CPU types / allow unsupported VM hosts.
+- Centralized Certificate Management.
+- VM PCI bus tree editing. (Change order of the VM's PCI devices / Change PCI slot numbers for VM devices / etc.)
+- UEFI vars support for non-SecureBoot VMs.
+- VM UEFI firmware replacement. (Upload replacement firmware for a VM to use via the WebUI.)
+- Additional Engine / VDSM Host OS support. (Alma / Rocky / Debian / etc.)
+- Integrated Power Utilization Monitoring.
+- Other: Free text entry.
 
 ***
 
